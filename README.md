@@ -2,6 +2,11 @@
 
 > 本地 Pixiv 作品归档、下载与壁纸工作台
 
+当前最新版本：**v0.8.0**
+
+- [下载最新安装包](https://github.com/24357/PixivStudio/releases/latest)
+- [夸克网盘备用下载](https://pan.quark.cn/s/d3eca3ef9b5f)
+
 本仓库是 **Pixiv Studio 的更新发布渠道**。这里会发布：
 
 - 新版安装包
@@ -20,9 +25,14 @@
 
 1. 打开本仓库的 [Releases](https://github.com/24357/PixivStudio/releases) 页面。
 2. 下载最新安装包 `PixivStudio-Setup-<version>.exe`。
-3. 首个带更新功能的版本发布后，Pixiv Studio 会在软件内读取最新 Release 的 `latest.json`，检查新版本、下载安装包并在软件内完成更新。
+3. 当前 v0.8.0 需要手动下载安装；自动更新将在后续版本接入。
+4. 后续带更新功能的版本会读取最新 Release 的 `latest.json`，在软件内检查新版本、下载安装包并完成更新。
 
-在自动更新功能发布前，请手动下载并运行安装包。
+## 更新渠道
+
+- **GitHub Releases**：主要下载渠道，也是后续自动更新的来源。
+- **夸克网盘**：国内访问不稳定时的备用手动下载渠道。
+- 打开 Pixiv Studio 的「设置 → 关于与帮助」即可看到这两个入口。
 
 ## 文档
 
