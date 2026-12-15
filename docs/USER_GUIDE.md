@@ -107,4 +107,5 @@ Pixiv Studio 是一个本地 Pixiv 作品归档、下载与壁纸工作台。应
 - 制作人：夕莉和她大肥鱼
 - QQ 讨论群：117905035
 - 运行环境：Windows 10 / 11（64 位），Microsoft Edge WebView2
+- 更新渠道：设置 → 关于与帮助，或 [GitHub Releases](https://github.com/24357/PixivStudio/releases) / [夸克网盘](https://pan.quark.cn/s/d3eca3ef9b5f)
 - 请仅用于自己有权访问、且仅用于个人备份的内容；遵守 Pixiv 服务条款和版权要求。
