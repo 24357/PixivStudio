@@ -1,7 +1,7 @@
 # Pixiv Studio 隐私政策
 
 最后更新：2026-12-15  
-适用版本：Pixiv Studio 0.8.0  
+适用版本：Pixiv Studio 0.8.1  
 制作人：夕莉和她大肥鱼  
 QQ 讨论群：117905035
 
