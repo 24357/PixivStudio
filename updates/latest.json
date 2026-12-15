@@ -1,0 +1,22 @@
+{
+  "version": "0.8.5",
+  "published_at": "2026-12-15T11:10:00+08:00",
+  "notes": "版本 0.8.5（2026-12-15）\n\n新增\n• 软件内自动更新：检查更新、下载安装包、SHA-256 校验、静默安装并自动重新启动。\n• 设置 → 关于与帮助 → 软件更新卡片；支持自动检查、手动检查、跳过版本和恢复更新提示。\n• 有新版时，左侧“设置”、设置页“关于与帮助”和右上角账号菜单显示小红点。\n• 外观设置新增字体大小：较小 / 标准 / 较大。\n• 设置与关于与帮助入口加入右上角账号菜单。\n• 修复更新程序重启新版时的运行环境继承问题。\n\n安装与更新\n• 新用户：运行 PixivStudio-Setup-0.8.5.exe 安装。\n• v0.8.1 更新引导版 / v0.8.5 用户：可直接在软件内自动更新。\n• 已安装 v0.8.0 或最早发布的 v0.8.1：旧版没有更新器，需要手动安装一次 v0.8.5。\n• 更新不会删除设置、登录状态、数据库和下载记录。\n",
+  "installer": {
+    "url": "https://github.com/24357/PixivStudio/releases/download/v0.8.5/PixivStudio-Setup-0.8.5.exe",
+    "size": 44640037,
+    "sha256": "F7D8CC9E23FC6734F9B67C7EC4E2CA846BD2739656EAE354F8D4E23AC3DE3734",
+    "filename": "PixivStudio-Setup-0.8.5.exe"
+  },
+  "update_package": {
+    "url": "https://github.com/24357/PixivStudio/releases/download/v0.8.5/PixivStudio-0.8.5-Update.zip",
+    "size": 41755180,
+    "sha256": "9916CB581996F543F50CC16CBBB816D94ACF17675611AD170B5EE5ADA4AC1103",
+    "filename": "PixivStudio-0.8.5-Update.zip"
+  },
+  "channels": {
+    "github": "https://github.com/24357/PixivStudio/releases/latest",
+    "quark": "https://pan.quark.cn/s/d3eca3ef9b5f"
+  },
+  "minimum_version": "0.8.1"
+}
