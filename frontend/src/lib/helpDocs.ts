@@ -553,7 +553,7 @@ export const HELP_TOPICS: HelpTopic[] = [
         blocks: [
           {
             type: "paragraph",
-            text: `${APP_TAGLINE}。${APP_PRODUCER}制作，面向个人本地整理与备份场景。`,
+            text: `${APP_TAGLINE}。${APP_PRODUCER}制作，支持批量下载原图、整理图片和浏览画师新作。`,
           },
           {
             type: "bullets",

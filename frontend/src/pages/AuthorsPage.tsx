@@ -3,6 +3,8 @@ import { useEffect, useMemo, useRef, useState } from "react";
 import { Link, useLocation, useNavigate, useParams } from "react-router-dom";
 import {
   CheckSquare,
+  Compass,
+  Tags,
   Download,
   ExternalLink,
   FolderOpen,
@@ -85,22 +87,23 @@ function AuthorsLanding() {
             PIXIV STUDIO
           </div>
           <h1>
-            从喜欢的作品开始，
+            P 站图片下载与整理
             <br />
-            整理你的本机图库。
+            <span>快捷浏览画师新作</span>
           </h1>
           <p className="landing-subtitle">
-            粘贴作品链接直接预览，或输入作者 ID，批量挑选原图。
+            粘贴作品链接下载原图或动图，输入画师 ID 批量选图。<br />
+            逛榜单、看关注动态，用标签和收藏整理下载的图片。
           </p>
           <div className="landing-actions">
             <Button variant="primary" onClick={openCommand}>
-              <Search size={16} /> 查找作者或作品 <kbd>Ctrl K</kbd>
+              <Search size={16} /> 查找画师或作品 <kbd>Ctrl K</kbd>
             </Button>
             {auth && !auth.logged_in ? (
               <Button variant="secondary" onClick={openLogin}>登录 Pixiv</Button>
             ) : null}
             <Link className="btn btn-ghost" to="/author/30837811">
-              <Images size={16} /> 打开示例作者
+              <Images size={16} /> 查看示例画师
             </Link>
           </div>
           <div className="landing-storage">
@@ -116,17 +119,17 @@ function AuthorsLanding() {
           <div className="landing-orbit orbit-one" />
           <div className="landing-orbit orbit-two" />
           <div className="landing-art-card card-a">
-            <div className="art-thumb" />
+            <div className="art-thumb"><Download size={50} strokeWidth={1.7} /></div>
             <div className="art-line" />
             <div className="art-line short" />
           </div>
           <div className="landing-art-card card-b">
-            <div className="art-thumb warm" />
+            <div className="art-thumb warm"><Compass size={50} strokeWidth={1.7} /></div>
             <div className="art-line" />
             <div className="art-line short" />
           </div>
           <div className="landing-art-card card-c">
-            <div className="art-thumb cool" />
+            <div className="art-thumb cool"><Tags size={50} strokeWidth={1.7} /></div>
             <div className="art-line" />
             <div className="art-line short" />
           </div>
@@ -135,18 +138,18 @@ function AuthorsLanding() {
       <section className="landing-features" aria-label="常用入口">
         <Link className="landing-feature" to="/rankings">
           <div className="landing-feature-icon"><Images size={19} /></div>
-          <h3>浏览榜单</h3>
-          <p>按时间和类型发现新作品，勾选喜欢的作品批量下载。</p>
+          <h3>逛 P 站榜单</h3>
+          <p>按日期和类型浏览热门作品，勾选喜欢的原图批量下载。</p>
         </Link>
         <Link className="landing-feature" to="/downloads">
           <div className="landing-feature-icon"><Download size={19} /></div>
-          <h3>查看下载队列</h3>
-          <p>查看进度、暂停任务，或重试未完成的下载。</p>
+          <h3>管理下载任务</h3>
+          <p>查看原图和动图的下载进度，暂停、继续或重试失败的任务。</p>
         </Link>
         <Link className="landing-feature" to="/library/images">
           <div className="landing-feature-icon"><FolderOpen size={19} /></div>
-          <h3>整理本机图片</h3>
-          <p>浏览已保存的图片，按作者或合集筛选，添加标签和备注。</p>
+          <h3>整理已下载的图片</h3>
+          <p>按画师筛选图片，批量收藏、添加标签，把常用筛选保存为智能合集。</p>
         </Link>
       </section>
     </div>

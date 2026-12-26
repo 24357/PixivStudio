@@ -1,12 +1,12 @@
 # 第三方软件与素材声明
 
-PixivStudio 自有代码使用 [Apache-2.0](LICENSE)。本页记录 v1.0.0-rc.4 的 Windows 构建来源及随附材料。各组件的版权、许可和免责声明见 [licenses](licenses/) 中的原文，保留各自的授权范围。下表含部分开发依赖和类型包，列入表中不表示其全部代码都进入运行包。
+PixivStudio 自有代码使用 [Apache-2.0](LICENSE)。本页记录 v1.0.0-rc.5 的 Windows 构建来源及随附材料。各组件的版权、许可和免责声明见 [licenses](licenses/) 中的原文，保留各自的授权范围。下表含部分开发依赖和类型包，列入表中不表示其全部代码都进入运行包。
 
 ## pystray 和重新组合
 
 托盘功能使用 [pystray 0.19.5](https://pypi.org/project/pystray/0.19.5/)，Copyright (C) 2016–2022 Moses Palmér。该库和对该库的使用受 LGPL v3 或更新版本约束。随附 [GNU GPL v3](licenses/pystray/COPYING)、[GNU LGPL v3](licenses/pystray/COPYING.LGPL) 和[本版本库源文件](licenses/pystray/src/pystray/)。允许修改库以及为调试这些修改而进行逆向工程。
 
-下载[同一标签的完整应用源码和构建脚本](https://github.com/24357/PixivStudio/tree/v1.0.0-rc.4)或本次 Release 的 source.zip。在源码根目录按 docs/BUILD.md 构建，再编辑 licenses/pystray/src/pystray 中的库源码，按该文档中“替换托盘库”一节重新组合。无需改动已签出的应用代码，也无需开发者签名密钥。
+下载[同一标签的完整应用源码和构建脚本](https://github.com/24357/PixivStudio/tree/v1.0.0-rc.5)或本次 Release 的 source.zip。在源码根目录按 docs/BUILD.md 构建，再编辑 licenses/pystray/src/pystray 中的库源码，按该文档中“替换托盘库”一节重新组合。无需改动已签出的应用代码，也无需开发者签名密钥。
 
 ## 运行库、界面和安装器
 

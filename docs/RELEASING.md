@@ -34,21 +34,21 @@ git remote -v
 
 ```powershell
 & .\scripts\build-installer.ps1
-& .\scripts\package.ps1 -Version 1.0.0-rc.4
+& .\scripts\package.ps1 -Version 1.0.0-rc.5
 ```
 
 只打源码可单独运行 `& .\scripts\package.ps1 -SourceOnly -OutputDir .\artifacts\source-only`。输出为全新目录，重试时请指定另一个空闲路径。正式版本变更要同步内部版本、版本资源、安装脚本、前端、说明、清单和标签。
 
 ```text
-artifacts/v1.0.0-rc.4/
-├── PixivStudio-v1.0.0-rc.4-source.zip
-│   └── PixivStudio-v1.0.0-rc.4-source/  源码、文档、许可、测试、构建脚本
-├── PixivStudio-v1.0.0-rc.4-win-x64.zip
-│   └── PixivStudio-v1.0.0-rc.4-win-x64/
+artifacts/v1.0.0-rc.5/
+├── PixivStudio-v1.0.0-rc.5-source.zip
+│   └── PixivStudio-v1.0.0-rc.5-source/  源码、文档、许可、测试、构建脚本
+├── PixivStudio-v1.0.0-rc.5-win-x64.zip
+│   └── PixivStudio-v1.0.0-rc.5-win-x64/
 │       ├── PixivStudio.exe
 │       ├── 使用说明.md、PRIVACY.md、docs/USER_GUIDE.md
 │       └── LICENSE、NOTICE、THIRD_PARTY_NOTICES.md、licenses/
-├── PixivStudio-Setup-v1.0.0-rc.4-win-x64.exe
+├── PixivStudio-Setup-v1.0.0-rc.5-win-x64.exe
 └── SHA256SUMS.txt
 ```
 
@@ -81,10 +81,10 @@ if ($LASTEXITCODE) { throw '源码推送失败' }
 
 ## 4. 创建预发布
 
-本节示例固定对应 RC4，仅供首次发布该标签时执行。请勿将预发布放到自动更新的 latest.json 中。下一个候选版应用新标签与对应附件。
+本节示例固定对应 RC5，仅供首次发布该标签时执行。请勿将预发布放到自动更新的 latest.json 中。下一个候选版应用新标签与对应附件。
 
 ```powershell
-$tag = 'v1.0.0-rc.4'
+$tag = 'v1.0.0-rc.5'
 $repo = '24357/PixivStudio'
 if ((git branch --show-current) -ne 'open-source' -or (git status --porcelain)) { throw '核对分支及工作区' }
 $existing = git ls-remote --tags origin "refs/tags/$tag"
@@ -103,9 +103,9 @@ gh release view $tag --repo $repo --json assets,isDraft,isPrerelease
 在网页草稿中检查附件清单与摘要、对应源码、安装提示、回退方式、未验证项目和外部链接。确认后执行以下命令。
 
 ```powershell
-gh release edit v1.0.0-rc.4 --repo 24357/PixivStudio --draft=false --prerelease --latest=false
+gh release edit v1.0.0-rc.5 --repo 24357/PixivStudio --draft=false --prerelease --latest=false
 if ($LASTEXITCODE) { throw '发布失败' }
-gh release view v1.0.0-rc.4 --repo 24357/PixivStudio --json url,isPrerelease,tagName,assets
+gh release view v1.0.0-rc.5 --repo 24357/PixivStudio --json url,isPrerelease,tagName,assets
 gh api repos/24357/PixivStudio/releases/latest --jq .tag_name
 ```
 

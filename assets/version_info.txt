@@ -19,14 +19,14 @@ VSVersionInfo(
                         StringStruct("CompanyName", "夕莉和她大肥鱼"),
                         StringStruct(
                             "FileDescription",
-                            "Pixiv Studio — 本地 Pixiv 作品归档与壁纸工作台",
+                            "Pixiv Studio — P 站图片下载、整理与快捷浏览",
                         ),
                         StringStruct("FileVersion", "1.0.0"),
                         StringStruct("InternalName", "PixivStudio"),
                         StringStruct("LegalCopyright", "© 夕莉和她大肥鱼"),
                         StringStruct("OriginalFilename", "PixivStudio.exe"),
                         StringStruct("ProductName", "Pixiv Studio"),
-                        StringStruct("ProductVersion", "1.0.0-rc.4"),
+                        StringStruct("ProductVersion", "1.0.0-rc.5"),
                         StringStruct(
                             "Comments",
                             "制作人：夕莉和她大肥鱼 · QQ 讨论群：117905035",

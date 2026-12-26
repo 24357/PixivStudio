@@ -16,7 +16,7 @@
 AppId={{86CD8C5C-CD5C-4F40-9DA1-BEBE7A611ABC}
 AppName={#MyAppName}
 AppVersion={#MyAppVersion}
-AppVerName={#MyAppName} {#MyAppVersion} RC4
+AppVerName={#MyAppName} {#MyAppVersion} RC5
 AppPublisher={#MyAppPublisher}
 AppPublisherURL={#MyAppURL}
 AppSupportURL={#MyAppURL}
@@ -82,7 +82,7 @@ Name: "chs"; MessagesFile: "languages\ChineseSimplified.isl"
 SetupAppTitle={#MyAppName}
 SetupWindowTitle=安装 {#MyAppName}
 WelcomeLabel1=欢迎安装 [name]
-WelcomeLabel2=本地 Pixiv 作品归档、下载与壁纸工作台。%n%n制作人：夕莉和她大肥鱼%nQQ 讨论群：117905035%n%n将安装到当前用户目录（无需管理员权限），并保留已有的设置、登录会话、数据库和下载记录。%nPixiv Studio 不收集任何用户数据，配置与日志仅保存在你的设备上。%n使用教程、隐私政策和更新渠道可在应用内「设置 → 关于与帮助」查看。
+WelcomeLabel2=P 站图片下载与整理工具。批量下载原图，整理收藏，快捷浏览画师新作。%n%n制作人：夕莉和她大肥鱼%nQQ 讨论群：117905035%n%n将安装到当前用户目录（无需管理员权限），并保留已有的设置、登录会话、数据库和下载记录。%n配置与日志默认保存在本机。登录、浏览、下载和检查更新会访问相应网络服务。%n使用教程、隐私政策和更新渠道可在应用内「设置 → 关于与帮助」查看。
 SelectDirDesc=选择 [name] 的安装位置。
 ReadyLabel1=安装前请确认
 ReadyLabel2a=点击“安装”开始。安装程序会保留你已有的设置、登录会话、数据库和下载记录。

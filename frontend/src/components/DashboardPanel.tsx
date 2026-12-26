@@ -34,9 +34,9 @@ export function DashboardPanel() {
     {paths.map(p=><SmartImage key={p} src={localImageUrl(p,240)} alt={p.split("/").pop()??""}/>)}</div>;
   return <section className="dashboard" aria-label="本机概览">
     <div className="dashboard-head">
-      <strong>{empty ? "还没有已索引的图片" : "我的工作台"}</strong>
+      <strong>{empty ? "本地图库" : "下载与图库概览"}</strong>
       <span>{!data.online ? "目录离线或尚未创建，显示上次索引" :
-        empty ? "已有图片？进入图片库刷新索引" : "按当前目录索引统计，作品按已识别 ID 去重"}</span>
+        empty ? "已有图片？在图片库刷新索引后即可整理。" : "按当前目录索引统计，作品按已识别 ID 去重"}</span>
       <button className="text-link" onClick={() => setRefresh(x=>x+1)}><RefreshCw size={13}/> 刷新统计</button>
     </div>
     {!empty && <div className="dashboard-stats">

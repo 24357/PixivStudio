@@ -21,7 +21,7 @@ if ($LASTEXITCODE) { throw '前端依赖安装失败' }
 
 直接依赖见 requirements.txt，发布使用锁定的 Windows 依赖清单。运行 `dist\PixivStudio.exe` 或先构建前端后运行 `python desktop.py`。请先阅读根目录使用说明的隔离试用部分。软件默认使用真实用户数据目录。
 
-需要安装版时执行 `& .\scripts\build-installer.ps1`，该命令会重建前端、主程序、安装向导图片与安装包。应用的内部数字版本是 1.0.0，发布渠道标记为 RC4。完整输出通过 `& .\scripts\package.ps1` 生成，目录与校验方法见 [发布指南](RELEASING.md)。
+需要安装版时执行 `& .\scripts\build-installer.ps1`，该命令会重建前端、主程序、安装向导图片与安装包。应用的内部数字版本是 1.0.0，发布渠道标记为 RC5。完整输出通过 `& .\scripts\package.ps1` 生成，目录与校验方法见 [发布指南](RELEASING.md)。
 
 ## 替换托盘库
 

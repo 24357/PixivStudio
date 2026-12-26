@@ -1597,7 +1597,7 @@ export function SettingsPage() {
           <div className="about-version-line">
             <span>{APP_TAGLINE}</span>
             <span>
-              v{meta?.app_version ?? "1.0.0"} RC4 · {APP_COPYRIGHT} ·{" "}
+              v{meta?.app_version ?? "1.0.0"} RC5 · {APP_COPYRIGHT} ·{" "}
               <span title={meta?.data_dir}>数据目录 {meta?.data_dir || "—"}</span>
             </span>
           </div>

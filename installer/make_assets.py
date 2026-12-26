@@ -141,7 +141,7 @@ def draw_side(target: tuple[int, int], *, dark: bool) -> Image.Image:
     centered_text(
         draw,
         (BASE_W / 2, 148),
-        "本地作品归档",
+        "P 站图片下载与整理",
         fnt=font(FONT_CJK, 9.5),
         fill=(166, 181, 255, 230),
     )
@@ -156,7 +156,7 @@ def draw_side(target: tuple[int, int], *, dark: bool) -> Image.Image:
         width=max(1, round(1 * SS)),
     )
 
-    features = ["作品归档", "原图与动图下载", "图片库整理", "桌面与软件背景"]
+    features = ["批量下载原图", "下载动图", "收藏与标签整理", "快捷浏览画师新作"]
     for index, feature in enumerate(features):
         y = 196 + index * 25
         draw.ellipse(

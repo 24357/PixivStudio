@@ -32,7 +32,7 @@ export function Sidebar() {
         <LogoMark size={36} />
         <span className="brand-copy">
           <span className="brand-name">Pixiv Studio</span>
-          <span className="brand-sub">作者作品归档</span>
+          <span className="brand-sub">P 站图片下载与整理</span>
         </span>
       </Link>
 
@@ -86,7 +86,7 @@ export function Sidebar() {
           className="sidebar-version"
           title="关于 Pixiv Studio"
         >
-          v{meta?.app_version ?? "1.0.0"}
+          v{meta?.app_version ?? "1.0.0"} RC5
         </Link>
       </div>
     </aside>

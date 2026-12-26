@@ -4,11 +4,11 @@ export const APP_QQ_GROUP = "117905035";
 export const APP_GITHUB_URL = "https://github.com/24357/PixivStudio";
 export const APP_GITHUB_RELEASES_URL = "https://github.com/24357/PixivStudio/releases";
 export const APP_QUARK_URL = "https://pan.quark.cn/s/d3eca3ef9b5f";
-export const APP_TAGLINE = "本地 Pixiv 作品归档、下载与壁纸工作台";
+export const APP_TAGLINE = "P 站图片下载、整理与快捷浏览";
 export const APP_RUNTIME = "Windows 10 / 11（64 位） · Microsoft Edge WebView2";
 export const APP_COPYRIGHT = "© 夕莉和她大肥鱼";
 export const APP_DESCRIPTION =
-  "Pixiv Studio 是一个运行在本机的 Pixiv 作品归档与本地媒体整理工具。登录后可以按作者、关注动态、热门榜单和搜索浏览作品，下载原图与动图；再用统一的图片索引整理收藏、标签和筛选视图，并把喜欢的图片设为桌面壁纸或软件背景。";
+  "Pixiv Studio 是一款 P 站图片下载与整理工具。登录 Pixiv 后，可以快速浏览榜单、搜索作品、查看关注动态，在画师主页批量下载原图，也可以单独下载动图。下载后，用收藏、标签和智能合集整理图片。";
 export const PRIVACY_STATEMENT =
   "配置、索引和日志默认保存在本机。登录、浏览、下载、关注刷新和检查更新会访问相应网络服务，详见隐私政策。";
 export const PRIVACY_LAST_UPDATED = "2026-12-27";

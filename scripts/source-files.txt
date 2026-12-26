@@ -69,6 +69,7 @@ desktop.py
 docs/BUILD.md
 docs/CHECKLIST.md
 docs/RELEASE-v1.0.0-rc.4.md
+docs/RELEASE-v1.0.0-rc.5.md
 docs/RELEASING.md
 docs/USER_GUIDE.md
 docs/images/home.png
